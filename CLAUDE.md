@@ -14,6 +14,8 @@
   - `visual-director` → `03-storyboard.md`, `04-scenes.json`, `04-cover.md`
   - `social-copywriter` → `05-captions.<lang>.md`
   - `science-fact-checker` → `06-qa-report.md`
+  - `video-renderer` → `<slug>.<lang>.mp4`, `preview.<lang>.png`
+- `render/` — Remotion renderer + Piper TTS (`node render.mjs <φάκελος> el en`). Templates σκηνών: `render/TEMPLATES.md`.
 
 ## Κανόνες
 - Κανένας αριθμός χωρίς πηγή σελίδας από το PDF.
