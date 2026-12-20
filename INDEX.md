@@ -43,12 +43,26 @@ The master file for every presentation I make. Read this first, then fill in a b
 
 The dark option (direction D) uses `#1C2733` slate, `#F2EFE8` warm white and `#F2A541` amber.
 
+### Accent options (all readable as text, contrast ≥ 4.5:1)
+
+| Accent | On off-white `#F6F4EF` | On slate `#1C2733` | Feel |
+|---|---|---|---|
+| Teal | `#0F6B69` | `#5CC8C2` | Scientific, calm |
+| Burnt orange | `#B8461A` | `#FF8A5B` | Energy, performance |
+| Cobalt | `#1F4FB5` | `#7FA7FF` | Trustworthy, academic |
+| Crimson | `#B0213A` | `#FF7A85` | Bold, urgent: key numbers only |
+| Emerald | `#17784A` | `#5FD39A` | Health, physiology |
+| Plum | `#6B2D6B` | `#D9A0E0` | Distinctive, uncommon in sport science |
+| Amber | `#8F5C00` | `#F2A541` | Warm, premium; strongest on dark slides |
+
+Compare them on the canvas's font sample boards.
+
 ### Fonts (all include Greek unless noted)
 
 | Direction | Titles | Body | Numbers |
 |---|---|---|---|
 | A · Lab Precision | IBM Plex Sans 600 | IBM Plex Sans 400 | IBM Plex Mono (Latin digits only, which is fine) |
-| B · Performance | Barlow Condensed (**no Greek**) | Barlow (**no Greek**) | Barlow Condensed |
+| B · Performance | Barlow Condensed (**no Greek**); candidate replacement: **Roboto Condensed** (has Greek) | Barlow (**no Greek**) or Roboto Condensed | same as titles |
 | C · Editorial Scientist | Source Serif 4 | Source Sans 3 | Source Sans 3 |
 | D · Slate | Manrope 700 | Manrope 400 | IBM Plex Mono |
 
