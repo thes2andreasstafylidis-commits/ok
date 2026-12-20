@@ -6,7 +6,11 @@
     },
     "format": "9:16",
     "resolution": "1080x1920",
-    "duration_sec": 64.9,
+    "duration_sec": 61.5,
+    "duration_sec_by_lang": {
+      "el": 57.3,
+      "en": 54.7
+    },
     "languages": [
       "el",
       "en"
@@ -18,7 +22,7 @@
     "music": {
       "mood": "upbeat sport",
       "bpm": 120,
-      "drop_at_scene": 11
+      "drop_at_scene": 12
     },
     "palette": {
       "bg": "#0B1426",
@@ -49,7 +53,7 @@
     },
     "font": "Montserrat ExtraBold",
     "source": "Stafylidis A. et al. (2026). Sports, 14, 261. DOI: 10.3390/sports14070261",
-    "timing_note": "start/end υπολογίζονται από τον renderer από τη φωνή· est_sec = μετρημένη διάρκεια Piper TTS (+0,25″) της μεγαλύτερης γλώσσας· duration_sec = άθροισμα (EL ≈ 64,2″, EN ≈ 53,8″)."
+    "timing_note": "start/end υπολογίζονται από τον renderer από τη φωνή (tts). est_sec = μετρημένη διάρκεια Piper TTS (ρυθμίσεις render.mjs, +0,1″) της μεγαλύτερης γλώσσας· duration_sec = άθροισμα των est_sec. Ανά γλώσσα: EL ≈ 57.3″, EN ≈ 54.7″."
   },
   "scenes": [
     {
@@ -81,28 +85,32 @@
           "en": "tracks every meter"
         }
       },
-      "visual": "Τεράστιο «GPS» σε λευκό πάνω σε navy, κίτρινη ετικέτα «ΠΟΔΟΣΦΑΙΡΟ».",
+      "visual": "Τεράστιο «GPS» σε λευκό πάνω σε navy, κίτρινη ετικέτα «ΠΟΔΟΣΦΑΙΡΟ». Το πρώτο frame έχει ήδη κείμενο και ερώτηση.",
       "animation": "Pop-in από μεγάλη κλίμακα, παλμός του «GPS» στον ρυθμό.",
       "highlight_color": "alert",
       "sfx": "whoosh",
       "source": "σ.8 (GPS WIMU PRO)",
-      "est_sec": 2.3
+      "est_sec": 2.0,
+      "est_sec_by_lang": {
+        "el": 2.04,
+        "en": 1.86
+      }
     },
     {
       "id": 2,
       "section": "hook",
       "template": "tools",
       "voiceover": {
-        "el": "Το κουρασμένο μυαλό; Δεν φαίνεται εκεί.",
-        "en": "A tired mind? It doesn't show up."
+        "el": "Το κουρασμένο μυαλό; Σχεδόν δεν φαίνεται.",
+        "en": "A tired mind? It barely shows up."
       },
       "tts": {
-        "el": "Το κουρασμένο μυαλό; Δεν φαίνεται εκεί.",
-        "en": "A tired mind? It doesn't show up."
+        "el": "Το κουρασμένο μυαλό; Σχεδόν δεν φαίνεται.",
+        "en": "A tired mind? It barely shows up."
       },
       "on_screen_text": {
-        "el": "Κουρασμένο μυαλό; Αόρατο.",
-        "en": "Tired mind? Invisible."
+        "el": "Κουρασμένο μυαλό; Σχεδόν αόρατο.",
+        "en": "Tired mind? Barely visible."
       },
       "props": {
         "title": {
@@ -121,31 +129,35 @@
           {
             "icon": "brain",
             "label": {
-              "el": "Μυαλό ?",
-              "en": "Mind ?"
+              "el": "Μυαλό: ελάχιστα",
+              "en": "Mind: barely"
             },
             "color": "alert"
           }
         ]
       },
-      "visual": "Δύο κάρτες δίπλα-δίπλα: GPS (λευκό, ✓) και εγκέφαλος (κίτρινο, ?).",
-      "animation": "Οι κάρτες σκάνε η μία μετά την άλλη· ο εγκέφαλος έρχεται τελευταίος.",
+      "visual": "Δύο κάρτες δίπλα-δίπλα: GPS (λευκό, ✓) και εγκέφαλος (κίτρινο) με ετικέτα «ελάχιστα»: σήμα αχνό, όχι μηδενικό.",
+      "animation": "Οι κάρτες σκάνε η μία μετά την άλλη· ο εγκέφαλος έρχεται τελευταίος και τρεμοπαίζει αχνά (σχεδόν αόρατος).",
       "highlight_color": "alert",
       "sfx": "pop",
-      "source": "σ.11, Πίν.3· σ.15· σ.28",
-      "est_sec": 2.7
+      "source": "σ.11, Πίν.3· σ.15· σ.25",
+      "est_sec": 2.7,
+      "est_sec_by_lang": {
+        "el": 2.69,
+        "en": 2.02
+      }
     },
     {
       "id": 3,
       "section": "mission",
       "template": "title",
       "voiceover": {
-        "el": "Οι ερευνητές, σε μια πολύ ενδιαφέρουσα έρευνα για την πνευματική κόπωση, ρώτησαν:",
-        "en": "In a fascinating study on mental fatigue, researchers asked one question."
+        "el": "Οι ερευνητές, σε μια πολύ ενδιαφέρουσα έρευνα",
+        "en": "In a fascinating study on mental fatigue,"
       },
       "tts": {
-        "el": "Οι ερευνητές, σε μια πολύ ενδιαφέρουσα έρευνα για την πνευματική κόπωση, ρώτησαν:",
-        "en": "In a fascinating study on mental fatigue, researchers asked one question."
+        "el": "Οι ερευνητές, σε μια πολύ ενδιαφέρουσα έρευνα",
+        "en": "In a fascinating study on mental fatigue,"
       },
       "on_screen_text": {
         "el": "Νέα έρευνα 2026",
@@ -168,18 +180,73 @@
       "highlight_color": "accent",
       "sfx": "whoosh",
       "source": "σ.1",
-      "est_sec": 4.4
+      "est_sec": 2.7,
+      "est_sec_by_lang": {
+        "el": 2.72,
+        "en": 2.42
+      }
     },
     {
       "id": 4,
       "section": "mission",
+      "template": "tools",
+      "voiceover": {
+        "el": "για την πνευματική κόπωση, ρώτησαν:",
+        "en": "researchers asked one question."
+      },
+      "tts": {
+        "el": "για την πνευματική κόπωση, ρώτησαν:",
+        "en": "researchers asked one question."
+      },
+      "on_screen_text": {
+        "el": "Ένα ερώτημα",
+        "en": "One question"
+      },
+      "props": {
+        "title": {
+          "el": "Το ερώτημα",
+          "en": "The question"
+        },
+        "items": [
+          {
+            "icon": "brain",
+            "label": {
+              "el": "Πνευματική κόπωση",
+              "en": "Mental fatigue"
+            },
+            "color": "text"
+          },
+          {
+            "icon": "question",
+            "label": {
+              "el": "Ένα ερώτημα",
+              "en": "One question"
+            },
+            "color": "alert"
+          }
+        ]
+      },
+      "visual": "Κάρτα εγκεφάλου (λευκό) και κάρτα «?» (κίτρινο) που κουμπώνουν δίπλα-δίπλα.",
+      "animation": "Pop-in διαδοχικά· το «?» κάνει μικρό wobble.",
+      "highlight_color": "alert",
+      "sfx": "pop",
+      "source": "σ.1",
+      "est_sec": 2.1,
+      "est_sec_by_lang": {
+        "el": 2.07,
+        "en": 1.83
+      }
+    },
+    {
+      "id": 5,
+      "section": "mission",
       "template": "hook",
       "voiceover": {
-        "el": "Κουράζονται μόνο τα πόδια ή και το μυαλό;",
+        "el": "Κουράζεται και το μυαλό;",
         "en": "Is it just the legs, or the mind too?"
       },
       "tts": {
-        "el": "Κουράζονται μόνο τα πόδια ή και το μυαλό;",
+        "el": "Κουράζεται και το μυαλό;",
         "en": "Is it just the legs, or the mind too?"
       },
       "on_screen_text": {
@@ -203,10 +270,14 @@
       "animation": "Zoom-in με bounce και ελαφρύς παλμός.",
       "highlight_color": "alert",
       "sfx": "pop",
-      "est_sec": 2.3
+      "est_sec": 2.1,
+      "est_sec_by_lang": {
+        "el": 1.6,
+        "en": 2.09
+      }
     },
     {
-      "id": 5,
+      "id": 6,
       "section": "cast",
       "template": "athletes",
       "voiceover": {
@@ -228,7 +299,7 @@
           "en": "Pro male soccer players"
         }
       },
-      "visual": "Count-up «40» και πλέγμα 24 ανδρικών φιγουρών ποδοσφαιριστών με κυανή φανέλα (όλοι μία ομάδα· δεν υπάρχουν πειραματικές ομάδες).",
+      "visual": "Count-up «40» και πλέγμα ανδρικών φιγουρών ποδοσφαιριστών με κυανή φανέλα (μία ομάδα, παίκτες γηπέδου· δεν υπάρχουν πειραματικές ομάδες). Στόχος: 40 φιγούρες (10 × 4). Σημείωση renderer: το template `athletes` σχεδιάζει έως 24 φιγούρες· ο αριθμός 40 φαίνεται στο count-up.",
       "animation": "Οι φιγούρες πετάγονται μία-μία με bounce, ο αριθμός μετράει από 0 σε 40.",
       "highlight_color": "groupA",
       "sfx": "pop",
@@ -251,10 +322,14 @@
         }
       ],
       "source": "σ.5",
-      "est_sec": 2.8
+      "est_sec": 2.5,
+      "est_sec_by_lang": {
+        "el": 2.45,
+        "en": 1.91
+      }
     },
     {
-      "id": 6,
+      "id": 7,
       "section": "cast",
       "template": "stat",
       "voiceover": {
@@ -294,18 +369,23 @@
         }
       ],
       "source": "σ.5–6",
-      "est_sec": 2.0
+      "tts_note": "EL: το σενάριο λέει «Δώδεκα αγώνες.», αλλά το Piper el_GR-rapunzelina-low το εκφωνεί ως ~4,7″ ακατάληπτου ήχου (φωνήματα ðˈoðek aɣˈones, σε όλες τις δοκιμές). Με «Δώδεκα επίσημοι αγώνες.» (όπως στα EN και στο κείμενο οθόνης) βγαίνει καθαρό ~1,7″.",
+      "est_sec": 1.7,
+      "est_sec_by_lang": {
+        "el": 1.7,
+        "en": 1.6
+      }
     },
     {
-      "id": 7,
+      "id": 8,
       "section": "experiment",
       "template": "tools",
       "voiceover": {
-        "el": "Πριν τη σέντρα, τεστ αντίδρασης 90 δευτερολέπτων στο κινητό.",
+        "el": "Τεστ αντίδρασης στο κινητό πριν τη σέντρα.",
         "en": "Before kickoff, a 90-second reaction test on a phone."
       },
       "tts": {
-        "el": "Πριν τη σέντρα, τεστ αντίδρασης ενενήντα δευτερολέπτων στο κινητό.",
+        "el": "Τεστ αντίδρασης στο κινητό πριν τη σέντρα.",
         "en": "Before kickoff, a ninety-second reaction test on a phone."
       },
       "on_screen_text": {
@@ -350,113 +430,67 @@
           "unit": "s"
         }
       ],
-      "source": "σ.7",
-      "est_sec": 4.1
-    },
-    {
-      "id": 8,
-      "section": "experiment",
-      "template": "stat",
-      "voiceover": {
-        "el": "Στον αγώνα, το GPS κατέγραφε κάθε σπριντ.",
-        "en": "During the match, GPS tracked every sprint."
-      },
-      "tts": {
-        "el": "Στον αγώνα, το τζι πι ες κατέγραφε κάθε σπριντ.",
-        "en": "During the match, GPS tracked every sprint."
-      },
-      "on_screen_text": {
-        "el": "Στον αγώνα: GPS",
-        "en": "During the match: GPS"
-      },
-      "props": {
-        "value": 18,
-        "decimals": 0,
-        "suffix": " Hz",
-        "icon": "gps",
-        "color": "text",
-        "label": {
-          "el": "18 καταγραφές το δευτερόλεπτο",
-          "en": "18 readings per second"
-        },
-        "size": 220
-      },
-      "visual": "Εικονίδιο GPS (γιλέκο-αισθητήρας WIMU PRO) και «18 Hz».",
-      "animation": "Το εικονίδιο κουμπώνει, count-up 0→18.",
-      "highlight_color": "text",
-      "sfx": "whoosh",
-      "data": [
-        {
-          "label": {
-            "el": "Συχνότητα GPS",
-            "en": "GPS sampling rate"
-          },
-          "value": 18,
-          "unit": "Hz"
-        }
-      ],
-      "source": "σ.8",
-      "est_sec": 3.1
+      "source": "σ.6–7",
+      "est_sec": 3.5,
+      "est_sec_by_lang": {
+        "el": 2.68,
+        "en": 3.48
+      }
     },
     {
       "id": 9,
       "section": "experiment",
       "template": "timeline",
       "voiceover": {
-        "el": "Και ξανά, μέσα σε 5 λεπτά από το σφύριγμα.",
-        "en": "Within 5 minutes of the final whistle, the same test again."
+        "el": "Ξανά, μέσα σε 5 λεπτά από το σφύριγμα.",
+        "en": "During the match, GPS tracked every sprint."
       },
       "tts": {
-        "el": "Και ξανά, μέσα σε πέντε λεπτά από το σφύριγμα.",
-        "en": "Within five minutes of the final whistle, the same test again."
+        "el": "Ξανά, μέσα σε πέντε λεπτά από το σφύριγμα.",
+        "en": "During the match, GPS tracked every sprint."
       },
       "on_screen_text": {
         "el": "Ξανά, ≤ 5′ μετά",
-        "en": "Again, ≤ 5 min after"
+        "en": "Match: GPS on"
       },
       "props": {
         "title": {
-          "el": "Ίδιο τεστ, δύο φορές",
-          "en": "Same test, twice"
+          "el": "Ίδιο τεστ, ξανά",
+          "en": "During the match"
         },
-        "steps": [
-          {
-            "label": {
-              "el": "Πριν",
-              "en": "Pre"
+        "steps": {
+          "el": [
+            {
+              "label": "Πριν",
+              "sub": "τεστ 90″",
+              "icon": "tablet",
+              "color": "groupA"
             },
-            "sub": {
-              "el": "τεστ 90″",
-              "en": "90-sec test"
+            {
+              "label": "≤ 5′ μετά",
+              "sub": "ξανά το τεστ",
+              "icon": "stopwatch",
+              "color": "groupB"
+            }
+          ],
+          "en": [
+            {
+              "label": "Kickoff",
+              "sub": "match starts",
+              "icon": "ball",
+              "color": "groupA"
             },
-            "icon": "tablet",
-            "color": "groupA"
-          },
-          {
-            "label": {
-              "el": "Αγώνας",
-              "en": "Match"
-            },
-            "sub": "GPS",
-            "icon": "gps",
-            "color": "accent"
-          },
-          {
-            "label": {
-              "el": "≤ 5′ μετά",
-              "en": "≤ 5 min post"
-            },
-            "sub": {
-              "el": "ξανά το τεστ",
-              "en": "test again"
-            },
-            "icon": "stopwatch",
-            "color": "groupB"
-          }
-        ]
+            {
+              "label": "GPS",
+              "sub": "every sprint",
+              "icon": "gps",
+              "color": "text"
+            }
+          ]
+        }
       },
-      "visual": "Κάθετη χρονογραμμή: Πριν (κυανό) → Αγώνας (λάιμ) → Μετά (κοραλί).",
-      "animation": "Η γραμμή γεμίζει από πάνω προς τα κάτω, κάθε βήμα γλιστράει μέσα.",
+      "visual": "EL: χρονογραμμή Πριν (κυανό) → ≤ 5′ μετά το σφύριγμα (κοραλί). EN: χρονογραμμή Σέντρα (κυανό) → GPS σε κάθε σπριντ (λευκό). Η εικόνα ακολουθεί τη σειρά της φωνής σε κάθε γλώσσα.",
+      "animation": "Η γραμμή γεμίζει από πάνω προς τα κάτω, κάθε βήμα γλιστράει μέσα (δεύτερο beat στο ~1,2″).",
       "highlight_color": "groupB",
       "sfx": "whoosh",
       "data": [
@@ -469,11 +503,84 @@
           "unit": "min"
         }
       ],
-      "source": "σ.6–7",
-      "est_sec": 3.4
+      "source": "σ.6–8",
+      "est_sec": 2.6,
+      "est_sec_by_lang": {
+        "el": 2.53,
+        "en": 2.57
+      }
     },
     {
       "id": 10,
+      "section": "experiment",
+      "template": "tools",
+      "voiceover": {
+        "el": "Το GPS κατέγραφε κάθε σπριντ.",
+        "en": "Within 5 minutes of the final whistle, the same test again."
+      },
+      "tts": {
+        "el": "Το τζι πι ες κατέγραφε κάθε σπριντ.",
+        "en": "Within five minutes of the final whistle, the same test again."
+      },
+      "on_screen_text": {
+        "el": "Στον αγώνα: GPS",
+        "en": "Again, ≤ 5 min after"
+      },
+      "props": {
+        "title": {
+          "el": "Στον αγώνα",
+          "en": "After the final whistle"
+        },
+        "items": {
+          "el": [
+            {
+              "icon": "gps",
+              "label": "GPS",
+              "color": "text"
+            },
+            {
+              "icon": "run",
+              "label": "Κάθε σπριντ",
+              "color": "text"
+            }
+          ],
+          "en": [
+            {
+              "icon": "stopwatch",
+              "label": "≤ 5 min",
+              "color": "groupB"
+            },
+            {
+              "icon": "tablet",
+              "label": "Same test",
+              "color": "groupB"
+            }
+          ]
+        }
+      },
+      "visual": "EL: κάρτες GPS και σπριντ (λευκό) που κουμπώνουν στον αθλητή. EN: κάρτες χρονομέτρου «≤ 5 min» και κινητού «Same test» σε κοραλί (= «μετά»).",
+      "animation": "Pop-in διαδοχικά· το δεύτερο εικονίδιο κουμπώνει στο ~1,5″ (εσωτερικό beat).",
+      "highlight_color": "groupB",
+      "sfx": "pop",
+      "data": [
+        {
+          "label": {
+            "el": "Επανάληψη τεστ μετά το σφύριγμα",
+            "en": "Re-test after final whistle"
+          },
+          "value": 5,
+          "unit": "min"
+        }
+      ],
+      "source": "σ.6–8",
+      "est_sec": 3.2,
+      "est_sec_by_lang": {
+        "el": 2.2,
+        "en": 3.17
+      }
+    },
+    {
+      "id": 11,
       "section": "open_loop",
       "template": "suspense",
       "voiceover": {
@@ -498,28 +605,32 @@
       "animation": "Παλμός του «?» και γέμισμα της μπάρας ως το τέλος της σκηνής.",
       "highlight_color": "alert",
       "sfx": "heartbeat",
-      "est_sec": 2.7
+      "est_sec": 2.5,
+      "est_sec_by_lang": {
+        "el": 2.48,
+        "en": 1.6
+      }
     },
     {
-      "id": 11,
+      "id": 12,
       "section": "reveal",
       "template": "bars",
       "voiceover": {
-        "el": "Η πνευματική κόπωση υπερδιπλασιάστηκε.",
-        "en": "Mental fatigue more than doubled."
+        "el": "Η αίσθηση πνευματικής κόπωσης υπερδιπλασιάστηκε.",
+        "en": "Perceived mental fatigue more than doubled."
       },
       "tts": {
-        "el": "Η πνευματική κόπωση υπερδιπλασιάστηκε.",
-        "en": "Mental fatigue more than doubled."
+        "el": "Η αίσθηση πνευματικής κόπωσης υπερδιπλασιάστηκε.",
+        "en": "Perceived mental fatigue more than doubled."
       },
       "on_screen_text": {
-        "el": "Κόπωση μυαλού ×2+",
-        "en": "Mental fatigue ×2+"
+        "el": "Αίσθηση κόπωσης ×2+",
+        "en": "Perceived fatigue ×2+"
       },
       "props": {
         "title": {
-          "el": "Κόπωση μυαλού (0–10)",
-          "en": "Mental fatigue (0–10)"
+          "el": "Αίσθηση πνευματικής κόπωσης (0–10)",
+          "en": "Perceived mental fatigue (0–10)"
         },
         "unit": "",
         "note": {
@@ -578,18 +689,22 @@
         }
       ],
       "source": "σ.10, Πίν.2",
-      "est_sec": 2.7
+      "est_sec": 3.0,
+      "est_sec_by_lang": {
+        "el": 2.95,
+        "en": 2.36
+      }
     },
     {
-      "id": 12,
+      "id": 13,
       "section": "reveal",
       "template": "stat",
       "voiceover": {
-        "el": "Οι αντιδράσεις έγιναν πιο αργές κατά 49 ms.",
-        "en": "Reactions got 49 ms slower."
+        "el": "Οι αντιδράσεις άργησαν κατά 49 χιλιοστά του δευτερολέπτου.",
+        "en": "Reactions got 49 milliseconds slower."
       },
       "tts": {
-        "el": "Οι αντιδράσεις έγιναν πιο αργές κατά σαράντα εννέα χιλιοστά του δευτερολέπτου.",
+        "el": "Οι αντιδράσεις άργησαν κατά σαράντα εννέα χιλιοστά του δευτερολέπτου.",
         "en": "Reactions got forty-nine milliseconds slower."
       },
       "on_screen_text": {
@@ -610,7 +725,7 @@
         }
       },
       "visual": "Ο WOW αριθμός «+49 ms» σε λάιμ, τεράστιος, με χρονόμετρο από πάνω.",
-      "animation": "Pop-in από μικρή κλίμακα, count-up 0→49, glow λάιμ.",
+      "animation": "Pop-in από μικρή κλίμακα, count-up 0→49, glow λάιμ· δεύτερο beat στο ~2″: shake/zoom-punch του αριθμού.",
       "highlight_color": "accent",
       "sfx": "ding",
       "data": [
@@ -640,23 +755,27 @@
         }
       ],
       "source": "σ.10, Πίν.1",
-      "est_sec": 4.3
+      "est_sec": 3.7,
+      "est_sec_by_lang": {
+        "el": 3.67,
+        "en": 2.6
+      }
     },
     {
-      "id": 13,
+      "id": 14,
       "section": "reveal",
       "template": "bars",
       "voiceover": {
-        "el": "Το κίνητρό τους όμως έμεινε ίδιο.",
+        "el": "Το κίνητρο όμως έμεινε ίδιο.",
         "en": "Yet their motivation stayed the same."
       },
       "tts": {
-        "el": "Το κίνητρό τους όμως έμεινε ίδιο.",
+        "el": "Το κίνητρο όμως έμεινε ίδιο.",
         "en": "Yet their motivation stayed the same."
       },
       "on_screen_text": {
-        "el": "Κίνητρο: ίδιο",
-        "en": "Motivation: unchanged"
+        "el": "Κίνητρο: καμία σημαντική αλλαγή",
+        "en": "Motivation: no significant change"
       },
       "props": {
         "title": {
@@ -689,8 +808,8 @@
           }
         ]
       },
-      "visual": "Δύο σχεδόν ίσες μπάρες από το 0 (κυανή/κοραλί): δεν «βαριόντουσαν», το μυαλό ήταν κουρασμένο.",
-      "animation": "Οι μπάρες ανεβαίνουν μαζί και σταματούν στο ίδιο ύψος.",
+      "visual": "Δύο μπάρες από το 0, αναλογικές, σχεδόν ίσες (κυανή/κοραλί).",
+      "animation": "Οι μπάρες ανεβαίνουν μαζί και σταματούν στα πραγματικά τους ύψη (3,76 / 3,67).",
       "highlight_color": "groupA",
       "sfx": "pop",
       "data": [
@@ -717,10 +836,14 @@
         }
       ],
       "source": "σ.10, Πίν.2",
-      "est_sec": 2.3
+      "est_sec": 2.0,
+      "est_sec_by_lang": {
+        "el": 1.99,
+        "en": 1.76
+      }
     },
     {
-      "id": 14,
+      "id": 15,
       "section": "reveal",
       "template": "tools",
       "voiceover": {
@@ -732,8 +855,8 @@
         "en": "And the GPS? Distance and sprints weren't linked to the drop."
       },
       "on_screen_text": {
-        "el": "Χιλιόμετρα & σπριντ: καμία σχέση",
-        "en": "Distance & sprints: no link"
+        "el": "Χιλιόμετρα & σπριντ: καμία σημαντική σχέση",
+        "en": "Distance & sprints: no clear link"
       },
       "props": {
         "title": {
@@ -760,52 +883,68 @@
         ]
       },
       "visual": "Κάρτες GPS και σπριντ σε γκρι με ✗.",
-      "animation": "Οι κάρτες σκάνε και «σβήνουν» σε γκρι.",
+      "animation": "Η πρώτη κάρτα σκάει στην ερώτηση «Και το GPS;», η δεύτερη στο ~1,8″ και μετά «σβήνουν» σε γκρι (εσωτερικό beat).",
       "highlight_color": "muted",
       "sfx": "whoosh",
       "data": [
         {
           "label": {
-            "el": "Απόσταση/σπριντ: max |r|",
-            "en": "Distance/sprint: max |r|"
+            "el": "Απόσταση/σπριντ ↔ ψυχοκινητικές μεταβολές: όλα |r| ≤",
+            "en": "Distance/sprint ↔ psychomotor change: all |r| ≤"
           },
           "value": 0.175,
-          "unit": "r"
+          "unit": ""
+        },
+        {
+          "label": {
+            "el": "Απόσταση/σπριντ: max |r| στον Πίν.3 (απόσταση/λεπτό ↔ Δδιακύμανσης%)",
+            "en": "Distance/sprint: max |r| in Tab.3 (distance/min ↔ Δvariation%)"
+          },
+          "value": 0.115,
+          "unit": ""
         }
       ],
       "source": "σ.11, Πίν.3",
-      "est_sec": 3.8
+      "est_sec": 3.6,
+      "est_sec_by_lang": {
+        "el": 3.65,
+        "en": 3.06
+      }
     },
     {
-      "id": 15,
+      "id": 16,
       "section": "reveal",
       "template": "stat",
       "voiceover": {
-        "el": "Μόνο οι απότομες επιταχύνσεις, ελάχιστα.",
-        "en": "Only hard accelerations, slightly."
+        "el": "Μόνο απότομες επιταχύνσεις και επιβραδύνσεις, ασθενικά.",
+        "en": "Only hard accelerations and decelerations, weakly."
       },
       "tts": {
-        "el": "Μόνο οι απότομες επιταχύνσεις, ελάχιστα.",
-        "en": "Only hard accelerations, slightly."
+        "el": "Μόνο απότομες επιταχύνσεις και επιβραδύνσεις, ασθενικά.",
+        "en": "Only hard accelerations and decelerations, weakly."
       },
       "on_screen_text": {
-        "el": "Επιταχύνσεις: μικρή σχέση",
-        "en": "Accelerations: weak link"
+        "el": "Ξεκινήματα & φρεναρίσματα: μικρή σχέση",
+        "en": "Accel & decel: weak link"
       },
       "props": {
         "value": 0.2,
-        "decimals": 2,
-        "prefix": "r = ",
+        "decimals": 1,
+        "prefix": "r ≈ ",
         "icon": "run",
         "color": "alert",
         "size": 200,
         "label": {
-          "el": "μικρή συσχέτιση με την πτώση",
-          "en": "weak link with the drop"
+          "el": "μικρή σχέση: επιταχύνσεις & επιβραδύνσεις",
+          "en": "weak link: accel & decel"
+        },
+        "suffix": {
+          "el": "–0,3",
+          "en": "–0.3"
         }
       },
-      "visual": "Αθλητής σε επιτάχυνση και «r = 0,20» σε κίτρινο, μέτριο μέγεθος (όχι WOW).",
-      "animation": "Count-up 0→0,20, ήπια είσοδος χωρίς έκρηξη.",
+      "visual": "Αθλητής σε επιτάχυνση/φρενάρισμα και «r ≈ 0,2» σε κίτρινο, μέτριο μέγεθος (όχι WOW): «αδύναμο σήμα».",
+      "animation": "Count-up 0→0,2, ήπια είσοδος χωρίς έκρηξη· ο αριθμός τρεμοπαίζει σαν αδύναμο σήμα.",
       "highlight_color": "alert",
       "sfx": "pop",
       "data": [
@@ -819,31 +958,51 @@
         },
         {
           "label": {
+            "el": "Επιταχύνσεις ↔ ΔRCS%",
+            "en": "Accelerations ↔ ΔRCS%"
+          },
+          "value": -0.242,
+          "unit": "r"
+        },
+        {
+          "label": {
             "el": "Επιταχύνσεις ↔ Δδιακύμανσης%",
             "en": "Accelerations ↔ Δvariation%"
           },
           "value": 0.276,
           "unit": "r"
+        },
+        {
+          "label": {
+            "el": "Επιβραδύνσεις ↔ ΔRCS%",
+            "en": "Decelerations ↔ ΔRCS%"
+          },
+          "value": -0.238,
+          "unit": "r"
         }
       ],
       "source": "σ.11, Πίν.3",
-      "est_sec": 3.0
+      "est_sec": 3.1,
+      "est_sec_by_lang": {
+        "el": 3.14,
+        "en": 2.81
+      }
     },
     {
-      "id": 16,
+      "id": 17,
       "section": "reveal",
       "template": "hook",
       "voiceover": {
-        "el": "Στην αυστηρότερη ανάλυση, κι αυτό χάθηκε.",
-        "en": "In the strictest analysis, even that vanished."
+        "el": "Στην αυστηρότερη ανάλυση, σχεδόν όλα χάθηκαν.",
+        "en": "In the strictest analysis, almost all of it vanished."
       },
       "tts": {
-        "el": "Στην αυστηρότερη ανάλυση, κι αυτό χάθηκε.",
-        "en": "In the strictest analysis, even that vanished."
+        "el": "Στην αυστηρότερη ανάλυση, σχεδόν όλα χάθηκαν.",
+        "en": "In the strictest analysis, almost all of it vanished."
       },
       "on_screen_text": {
-        "el": "Αυστηρότερη ανάλυση: χάθηκε",
-        "en": "Strictest analysis: gone"
+        "el": "Αυστηρότερη ανάλυση: σχεδόν χάθηκε",
+        "en": "Strictest analysis: almost gone"
       },
       "props": {
         "kicker": {
@@ -851,18 +1010,18 @@
           "en": "STRICTEST ANALYSIS"
         },
         "big": {
-          "el": "Χάθηκε",
-          "en": "Gone"
+          "el": "Σχεδόν χάθηκε",
+          "en": "Almost gone"
         },
-        "bigSize": 180,
+        "bigSize": 150,
         "color": "muted",
         "text": {
-          "el": "ούτε οι επιταχύνσεις",
-          "en": "not even accelerations"
+          "el": "έμεινε μόνο: φρενάρισμα → ακρίβεια",
+          "en": "only left: decel → accuracy"
         }
       },
-      "visual": "Η λέξη «Χάθηκε» σε γκρι, σαν να ξεθωριάζει.",
-      "animation": "Pop-in και αργός παλμός, χωρίς χρώμα.",
+      "visual": "Η φράση «Σχεδόν χάθηκε» σε γκρι, σαν να ξεθωριάζει· από κάτω μικρή γραμμή «έμεινε μόνο: φρενάρισμα → ακρίβεια».",
+      "animation": "Pop-in και αργός παλμός, χωρίς χρώμα· η υπο-γραμμή εμφανίζεται στο ~1,5″.",
       "highlight_color": "muted",
       "sfx": "drop",
       "data": [
@@ -873,30 +1032,92 @@
           },
           "value": 0.484,
           "unit": ""
+        },
+        {
+          "label": {
+            "el": "Μικτό μοντέλο: επιβραδύνσεις → ακρίβεια (p)",
+            "en": "Mixed model: decelerations → accuracy (p)"
+          },
+          "value": 0.023,
+          "unit": ""
+        },
+        {
+          "label": {
+            "el": "Μικτό μοντέλο: επιβραδύνσεις → ακρίβεια (B)",
+            "en": "Mixed model: decelerations → accuracy (B)"
+          },
+          "value": 0.088,
+          "unit": ""
         }
       ],
       "source": "σ.15",
-      "est_sec": 3.0
+      "est_sec": 3.1,
+      "est_sec_by_lang": {
+        "el": 2.82,
+        "en": 3.11
+      }
     },
     {
-      "id": 17,
+      "id": 18,
+      "section": "practical",
+      "template": "title",
+      "voiceover": {
+        "el": "Προπονητής ποδοσφαίρου;",
+        "en": "Soccer coach?"
+      },
+      "tts": {
+        "el": "Προπονητής ποδοσφαίρου;",
+        "en": "Soccer coach?"
+      },
+      "on_screen_text": {
+        "el": "Για προπονητές ποδοσφαίρου",
+        "en": "For soccer coaches"
+      },
+      "props": {
+        "kicker": {
+          "el": "ΠΡΑΚΤΙΚΑ",
+          "en": "IN PRACTICE"
+        },
+        "title": {
+          "el": "Για προπονητές ποδοσφαίρου",
+          "en": "For soccer coaches"
+        },
+        "journal": {
+          "el": "Δείγμα: 40 επαγγελματίες, άνδρες",
+          "en": "Sample: 40 pro men"
+        },
+        "icon": "ball"
+      },
+      "visual": "Κάρτα με μπάλα και «Για προπονητές ποδοσφαίρου»· από κάτω υπενθύμιση δείγματος (40 επαγγελματίες, άνδρες).",
+      "animation": "Η κάρτα γλιστράει μέσα, η μπάλα κάνει bounce.",
+      "highlight_color": "accent",
+      "sfx": "whoosh",
+      "source": "σ.5· σ.25–26",
+      "est_sec": 2.0,
+      "est_sec_by_lang": {
+        "el": 1.99,
+        "en": 1.6
+      }
+    },
+    {
+      "id": 19,
       "section": "practical",
       "template": "checklist",
       "voiceover": {
-        "el": "Πρακτικά, αν είσαι προπονητής, βάλε ένα τεστ 90 δευτερολέπτων πριν και μετά.",
-        "en": "Coach? Add a 90-second phone test before and after matches."
+        "el": "Βάλε τεστ 90 δευτερολέπτων πριν και μετά τον αγώνα.",
+        "en": "Add a 90-second phone test before and after matches."
       },
       "tts": {
-        "el": "Πρακτικά, αν είσαι προπονητής, βάλε ένα τεστ ενενήντα δευτερολέπτων πριν και μετά.",
-        "en": "Coach? Add a ninety-second phone test before and after matches."
+        "el": "Βάλε τεστ ενενήντα δευτερολέπτων πριν και μετά τον αγώνα.",
+        "en": "Add a ninety-second phone test before and after matches."
       },
       "on_screen_text": {
-        "el": "Για προπονητές",
-        "en": "For coaches"
+        "el": "Τεστ 90″ πριν & μετά",
+        "en": "90-sec test, pre & post"
       },
       "props": {
         "title": {
-          "el": "Αύριο στην προπόνηση",
+          "el": "Την επόμενη μέρα αγώνα",
           "en": "Your next match day"
         },
         "items": [
@@ -911,7 +1132,7 @@
         ]
       },
       "visual": "Checklist με δύο κουτάκια που τικάρονται σε λάιμ.",
-      "animation": "Κάθε γραμμή γλιστράει μέσα και το ✓ σκάει.",
+      "animation": "Κάθε γραμμή γλιστράει μέσα και το ✓ σκάει (δεύτερο ✓ στο ~1,8″).",
       "highlight_color": "accent",
       "sfx": "ding",
       "data": [
@@ -925,10 +1146,14 @@
         }
       ],
       "source": "σ.25–26",
-      "est_sec": 4.6
+      "est_sec": 2.9,
+      "est_sec_by_lang": {
+        "el": 2.92,
+        "en": 2.84
+      }
     },
     {
-      "id": 18,
+      "id": 20,
       "section": "practical",
       "template": "timeline",
       "voiceover": {
@@ -977,18 +1202,22 @@
       "highlight_color": "groupA",
       "sfx": "pop",
       "source": "σ.25–26",
-      "est_sec": 2.4
+      "est_sec": 2.1,
+      "est_sec_by_lang": {
+        "el": 2.05,
+        "en": 2.1
+      }
     },
     {
-      "id": 19,
+      "id": 21,
       "section": "honest_note",
       "template": "caveat",
       "voiceover": {
-        "el": "Προσοχή: μία ομάδα, χωρίς ομάδα ελέγχου, προκαταρκτικά ευρήματα.",
+        "el": "Προσοχή: μία ομάδα, χωρίς ομάδα ελέγχου.",
         "en": "Fair warning: one team, no control group, preliminary findings."
       },
       "tts": {
-        "el": "Προσοχή: μία ομάδα, χωρίς ομάδα ελέγχου, προκαταρκτικά ευρήματα.",
+        "el": "Προσοχή: μία ομάδα, χωρίς ομάδα ελέγχου.",
         "en": "Fair warning: one team, no control group, preliminary findings."
       },
       "on_screen_text": {
@@ -1001,14 +1230,18 @@
           "en": "One team · no control group · preliminary"
         }
       },
-      "visual": "Ουδέτερο γκρι badge με ⚠.",
-      "animation": "Ήπιο pop-in, χωρίς SFX.",
+      "visual": "Ουδέτερο γκρι badge με ⚠ (στα EL το «προκαταρκτικά» μένει μόνο στο badge).",
+      "animation": "Ήπιο pop-in, χωρίς SFX· οι τρεις όροι εμφανίζονται διαδοχικά (εσωτερικά beats).",
       "highlight_color": "muted",
       "source": "σ.26–28",
-      "est_sec": 4.4
+      "est_sec": 4.2,
+      "est_sec_by_lang": {
+        "el": 2.76,
+        "en": 4.15
+      }
     },
     {
-      "id": 20,
+      "id": 22,
       "section": "cta",
       "template": "cta",
       "voiceover": {
@@ -1033,10 +1266,14 @@
       "animation": "Bounce του εικονιδίου.",
       "highlight_color": "accent",
       "sfx": "whoosh",
-      "est_sec": 1.8
+      "est_sec": 1.7,
+      "est_sec_by_lang": {
+        "el": 1.7,
+        "en": 1.6
+      }
     },
     {
-      "id": 21,
+      "id": 23,
       "section": "cta",
       "template": "hook",
       "voiceover": {
@@ -1071,8 +1308,12 @@
       "animation": "Pop-in και παλμός όπως στο hook.",
       "highlight_color": "alert",
       "sfx": "riser",
-      "source": "σ.28",
-      "est_sec": 2.8
+      "source": "σ.25· σ.28",
+      "est_sec": 2.5,
+      "est_sec_by_lang": {
+        "el": 2.5,
+        "en": 2.19
+      }
     }
   ],
   "captions": {

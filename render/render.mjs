@@ -117,7 +117,7 @@ for (const lang of langs) {
     const frames = Math.max(Math.round(1.6 * FPS), Math.ceil((dur + 0.1) * FPS));
     const sfx = s.sfx && sfxNames.has(s.sfx) ? s.sfx : null;
     return {
-      template: s.template,
+      template: pick(s.template, lang),
       props: pick(s.props || {}, lang),
       on_screen_text: pick(s.on_screen_text, lang),
       audio,

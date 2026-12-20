@@ -79,22 +79,22 @@ export const Title = ({p}) => {
 export const Athletes = ({p, lang}) => {
   const groups = p.groups && p.groups.length ? p.groups : [{count: p.count, color: 'groupA'}];
   const total = groups.reduce((a, g) => a + g.count, 0);
-  const shown = Math.min(total, 24);
+  const shown = Math.min(total, 40);
   const scale = shown / total;
   const figs = [];
   groups.forEach((g) => {
     const n = Math.max(1, Math.round(g.count * scale));
     for (let i = 0; i < n; i++) figs.push(color(g.color));
   });
-  const perRow = figs.length > 12 ? 6 : figs.length > 6 ? 4 : 3;
-  const size = perRow === 6 ? 120 : perRow === 4 ? 150 : 190;
+  const perRow = figs.length > 24 ? 8 : figs.length > 12 ? 6 : figs.length > 6 ? 4 : 3;
+  const size = perRow === 8 ? 96 : perRow === 6 ? 120 : perRow === 4 ? 150 : 190;
   return (
     <div style={center}>
       <CountUp value={p.count ?? total} lang={lang} size={210} prefix={p.prefix || ''} suffix={p.suffix || ''} dur={Math.min(40, figs.length * 2 + 8)} />
       <Headline delay={4} size={58} c={PALETTE.text}>{p.label}</Headline>
       <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', width: perRow * (size + 14), gap: 14}}>
         {figs.map((c, i) => (
-          <Athlete key={i} jersey={c} size={size} delay={6 + i * 2} />
+          <Athlete key={i} jersey={c} size={size} delay={6 + i * (figs.length > 24 ? 1 : 2)} />
         ))}
       </div>
       {groups.length > 1 && (
