@@ -1,4 +1,28 @@
 {
+  "source": {
+    "authors": [
+      "Stafylidis, A.",
+      "Staiano, W.",
+      "Mandroukas, A.",
+      "Michailidis, Y.",
+      "Isbilir, M.",
+      "Vardakis, L.",
+      "Fousekis, A.",
+      "Chatzinikolaou, K.",
+      "Salazar Bonet, L. R.",
+      "Ferri-Caruana, A.",
+      "Tsigilis, N.",
+      "Romagnoli, M.",
+      "Metaxas, T. I."
+    ],
+    "year": 2026,
+    "title": "Exploring a Mental Fatigue Signal Hidden in GPS Data: Acute Pre-to-Post-Match Psychomotor Performance and Exploratory Associations with External Load in Professional Soccer",
+    "journal": "Sports",
+    "volume": "14",
+    "article": "261",
+    "doi": "10.3390/sports14070261",
+    "url": "https://doi.org/10.3390/sports14070261"
+  },
   "video": {
     "title": {
       "el": "Το GPS μετράει μέτρα, όχι μυαλό",

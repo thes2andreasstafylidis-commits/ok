@@ -137,6 +137,23 @@
 
 ---
 
+### Βιβλιογραφική αναφορά
+[σ.1]
+```
+- authors: [Stafylidis, A., Staiano, W., Mandroukas, A., Michailidis, Y., Isbilir, M., Vardakis, L., Fousekis, A., Chatzinikolaou, K., Salazar Bonet, L. R., Ferri-Caruana, A., Tsigilis, N., Romagnoli, M., Metaxas, T. I.]
+- year: 2026
+- title: Exploring a Mental Fatigue Signal Hidden in GPS Data: Acute Pre-to-Post-Match Psychomotor Performance and Exploratory Associations with External Load in Professional Soccer
+- journal: Sports
+- volume: 14
+- article: 261
+- doi: 10.3390/sports14070261
+- url: https://doi.org/10.3390/sports14070261
+- apa: Stafylidis, A., Staiano, W., Mandroukas, A., Michailidis, Y., Isbilir, M., Vardakis, L., Fousekis, A., Chatzinikolaou, K., Salazar Bonet, L. R., Ferri-Caruana, A., Tsigilis, N., Romagnoli, M., & Metaxas, T. I. (2026). Exploring a mental fatigue signal hidden in GPS data: Acute pre-to-post-match psychomotor performance and exploratory associations with external load in professional soccer. Sports, 14, Article 261. https://doi.org/10.3390/sports14070261
+```
+- Σημείωση: ο αριθμός τεύχους (issue) δεν τυπώνεται στην πρώτη σελίδα (μόνο «Sports 2026, 14, 261»), γι' αυτό δεν μπαίνει στην αναφορά APA.
+
+---
+
 ### Γλωσσάρι για θεατή
 - **Πνευματική κόπωση (Mental fatigue):** κούραση του μυαλού, όχι των μυών.
 - **Ψυχοκινητική απόδοση:** πόσο γρήγορα και σωστά αντιδράς κινητικά.

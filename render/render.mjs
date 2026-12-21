@@ -94,6 +94,30 @@ function speakable(scene, lang) {
   return pick(scene.tts ?? scene.voiceover, lang) || '';
 }
 
+// End card with the original study, built from spec.source (see TEMPLATES.md).
+function sourceScene(src) {
+  const authors = Array.isArray(src.authors) ? src.authors : [src.authors];
+  const short = authors.length > 2 ? `${authors[0].split(/[ ,]/)[0]} et al.` : authors.join(' & ');
+  const journal = [src.journal, src.volume, src.article].filter(Boolean).join(', ');
+  const doi = src.doi ? `doi.org/${src.doi}` : src.url;
+  return {
+    template: 'source',
+    sfx: 'ding',
+    voiceover: {el: 'Δες την πρωτότυπη έρευνα στον σύνδεσμο από κάτω.', en: 'See the original study in the link below.'},
+    on_screen_text: {el: 'Πρωτότυπη έρευνα ↓', en: 'Original study ↓'},
+    props: {
+      kicker: {el: 'ΠΗΓΗ', en: 'SOURCE'},
+      text: {el: 'Δες την πρωτότυπη έρευνα στο link από κάτω', en: 'See the original study in the link below'},
+      authors: short,
+      year: src.year,
+      title: src.title,
+      journal,
+      doi,
+    },
+  };
+}
+if (spec.source && !spec.scenes.some((s) => s.template === 'source')) spec.scenes.push(sourceScene(spec.source));
+
 const sfxNames = ensureSfx();
 // 1) Voice for every language first: the bundle copies public/ when it is made.
 const plans = {};
@@ -114,7 +138,8 @@ for (const lang of langs) {
       dur = duration(wav);
       audio = path.relative(path.join(HERE, 'public'), wav);
     }
-    const frames = Math.max(Math.round(1.6 * FPS), Math.ceil((dur + 0.1) * FPS));
+    const hold = s.template === 'source' ? 1.5 : 0.1; // let viewers read the citation
+    const frames = Math.max(Math.round(1.6 * FPS), Math.ceil((dur + hold) * FPS));
     const sfx = s.sfx && sfxNames.has(s.sfx) ? s.sfx : null;
     return {
       template: pick(s.template, lang),

@@ -284,7 +284,41 @@ export const Cta = ({p}) => {
   );
 };
 
+/** End card: "see the original study" + full citation. */
+export const Source = ({p}) => {
+  const frame = useCurrentFrame();
+  const bounce = Math.abs(Math.sin(frame / 6)) * 18;
+  return (
+    <div style={{...center, gap: 34}}>
+      <PopIn>
+        <div style={{background: PALETTE.accent, color: PALETTE.bg, fontWeight: 900, fontSize: 40, letterSpacing: 4, padding: '10px 28px', borderRadius: 14}}>
+          {p.kicker}
+        </div>
+      </PopIn>
+      <Headline delay={4} size={70}>{p.text}</Headline>
+      <SlideUp delay={10} style={{width: 920}}>
+        <div style={{background: PALETTE.bg2, border: `3px solid ${PALETTE.groupA}`, borderRadius: 30, padding: '34px 38px', display: 'flex', flexDirection: 'column', gap: 16}}>
+          <div style={{fontSize: 34, fontWeight: 800, color: PALETTE.groupA}}>
+            {p.authors} ({p.year})
+          </div>
+          <div style={{fontSize: 34, fontWeight: 800, color: PALETTE.text, lineHeight: 1.2, display: '-webkit-box', WebkitLineClamp: 7, WebkitBoxOrient: 'vertical', overflow: 'hidden'}}>
+            {p.title}
+          </div>
+          <div style={{fontSize: 32, fontWeight: 600, color: PALETTE.muted, fontStyle: 'italic'}}>{p.journal}</div>
+          <div style={{fontSize: 34, fontWeight: 800, color: PALETTE.accent, wordBreak: 'break-all'}}>{p.doi}</div>
+        </div>
+      </SlideUp>
+      <div style={{transform: `translateY(${bounce}px)`}}>
+        <svg width="120" height="120" viewBox="0 0 100 100">
+          <path d="M50 14 V80 M22 54 L50 82 L78 54" fill="none" stroke={PALETTE.accent} strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      </div>
+    </div>
+  );
+};
+
 export const TEMPLATES = {
+  source: Source,
   hook: Hook,
   title: Title,
   athletes: Athletes,

@@ -108,3 +108,49 @@
 - [x] Υπότιτλοι εκτός UI ζωνών (`safe_bottom_px: 250`).
 - [x] Μπάρες από το 0 και αναλογικές (επαληθεύτηκε στον renderer: `max = Math.max(...)`, κόμμα δεκαδικών στα el).
 - [x] Props ανά γλώσσα (σκ.9–10) αποδίδονται σωστά από το `pick()` του `render.mjs`.
+
+---
+
+## Γύρος 3 (πηγή & brief)
+
+**ΑΠΟΤΕΛΕΣΜΑ: PASS**
+
+Έλεγχος απευθείας στο PDF (`papers/mental-fatigue-gps.pdf`), σ.1 (κεφαλίδα, συγγραφείς, υποσέλιδο «Sports 2026, 14, 261 · https://doi.org/10.3390/sports14070261») και σ.5–11 για τους αριθμούς του brief.
+
+### Βιβλιογραφική αναφορά
+
+| Στοιχείο | Αρχείο | Τι λέει το PDF (σελίδα) | Εντάξει/Λάθος |
+|---|---|---|---|
+| 13 συγγραφείς, σειρά και αρχικά (Stafylidis … Salazar Bonet, L. R., Ferri-Caruana, A., … Metaxas, T. I.) | 01 κάρτα, 04 `source.authors` | Ίδια σειρά, 13 ονόματα (σ.1) | Εντάξει |
+| 6 πρώτοι + et al. (Stafylidis … Vardakis) | 05 el/en, 3 πλατφόρμες | Οι 6 πρώτοι στη σ.1 είναι Stafylidis, Staiano, Mandroukas, Michailidis, Isbilir, Vardakis | Εντάξει |
+| Έτος 2026 | 01, 04, 05 | «Sports 2026», Published 24 June 2026 (σ.1) | Εντάξει |
+| Τίτλος «Exploring a Mental Fatigue Signal Hidden in GPS Data: Acute Pre-to-Post-Match Psychomotor Performance and Exploratory Associations with External Load in Professional Soccer» | 01, 04, 05 | Λέξη προς λέξη ίδιος (σ.1) | Εντάξει |
+| Περιοδικό Sports, τόμος 14, άρθρο 261 | 01, 04, 05 | «Sports 2026, 14, 261» (σ.1) | Εντάξει |
+| DOI 10.3390/sports14070261 και `https://doi.org/10.3390/sports14070261` | 01, 04 `source.doi/url`, 05 | Ίδιο (σ.1) | Εντάξει |
+| Κάρτα τέλους renderer: «Stafylidis et al. (2026)» + τίτλος + «Sports, 14, 261» + «doi.org/10.3390/sports14070261» | `render.mjs` `sourceScene()` με το `source` του 04 | Το `authors[0].split(/[ ,]/)[0]` δίνει «Stafylidis», το journal γίνεται «Sports, 14, 261» | Εντάξει |
+| Μη αναγραφή τεύχους (issue) | 01 | Η σ.1 δεν τυπώνει τεύχος (το «07» υπάρχει μόνο μέσα στο DOI) | Εντάξει |
+
+### Brief «📌 Σε 1 λεπτό» / "In 1 minute" (ίδιο σε TikTok, Instagram, YouTube, el και en)
+
+| Ισχυρισμός | Αρχείο | Τι λέει το PDF (σελίδα) | Εντάξει/Λάθος |
+|---|---|---|---|
+| 12 επίσημοι αγώνες / 12 official matches | 05 el/en | «12 competitive matches» (σ.5)· έγινε δεκτό στον Γύρο 2 | Εντάξει |
+| 40 επαγγελματίες ποδοσφαιριστές, άνδρες | 05 el/en | «40 professional male soccer players» (σ.5) | Εντάξει |
+| Τεστ αντίδρασης 90″ στο κινητό | 05 el/en | «90 s PFTT … SOMA-NPT application installed on an iOS smartphone» (σ.7) | Εντάξει |
+| Μέσα σε 5 λεπτά από το τελικό σφύριγμα | 05 el/en | «within 5 min after the final whistle» (σ.6) | Εντάξει |
+| GPS στον αγώνα | 05 el/en | WIMU PRO GPS 18 Hz κατά τον αγώνα (σ.6) | Εντάξει |
+| Χρόνος αντίδρασης +49 ms | 05 el/en | 389,7 → 438,9 ms, +49,1 ms (σ.10, Πίν.1) | Εντάξει |
+| Πνευματική κόπωση 3,52 → 8,48 στα 10 | 05 el/en | M-VAS 3,52 → 8,48 (0–10) (σ.10) | Εντάξει |
+| Χιλιόμετρα και σπριντ δεν συνδέθηκαν με την πτώση | 05 el/en | «total distance … HSR and sprint distances … not significantly associated» (σ.11) | Εντάξει |
+| Παρατηρησιακή, μία ομάδα ανδρών, χωρίς ομάδα ελέγχου | 05 el/en | Repeated-measures χωρίς ομάδα ελέγχου, μία ομάδα (σ.5–6, σ.26) | Εντάξει |
+| Αιτιότητα | 05 el/en | Περιγραφικά ρήματα («αυξήθηκε», «δεν συνδέθηκαν» / "rose", "were not linked") | Εντάξει |
+
+Αριθμοί ίδιοι σε el και en (κόμμα/τελεία δεκαδικών μόνο). Η δομή του μπλοκ ταιριάζει με την ενότητα 9: brief 3 προτάσεων (τι, κύριο εύρημα, περιορισμός), 6 πρώτοι + et al., πλήρης τίτλος, περιοδικό/τόμος/άρθρο, `https://doi.org/<doi>`, «Link και στο bio» σε TikTok/Instagram, clickable σύνδεσμος στο YouTube.
+
+### Προτάσεις (όχι λόγος FAIL)
+
+1. **video-renderer / orchestrator, επανάληψη render:** τα `mental-fatigue-gps.el.mp4` / `.en.mp4` και τα `preview.*.png` (20/12, 23:03–23:05) είναι παλιότερα από το `04-scenes.json` (21/12, 08:43). Τα τωρινά βίντεο δεν έχουν την κάρτα τέλους «Πρωτότυπη έρευνα». Τρέξτε ξανά `node render.mjs <φάκελος> el en`.
+2. **visual-director, διάρκεια:** `video.duration_sec` = 61,5″ (EL ≈ 57,3″, EN ≈ 54,7″). Η κάρτα πηγής προσθέτει φωνή (~3″) και 1,5″ αναμονή, άρα το EL θα φτάσει περίπου τα 62″, πάνω από το όριο 35–60″ της ενότητας 10. Πρόταση: συντομεύστε το voiceover της σκ.21 σε «Προσοχή: μία ομάδα μόνο.» ή αφαιρέστε τη σκ.23 (επανάληψη του hook), αφού το κλείσιμο είναι πλέον η κάρτα πηγής. Μετρήστε ξανά μετά το render.
+3. **copywriter, Instagram (el/en):** η γραμμή «Πηγή: Stafylidis et al. (2026). Sports, 14, 261. DOI: …» / "Source: …" διπλασιάζει την αναφορά, αφού υπάρχει το μπλοκ «Πρωτότυπη έρευνα». Αφαιρέστε τη, όπως έγινε στο YouTube.
+4. **orchestrator, `00-PACKAGE.md`:** είναι από 20/12, 23:01 και έχει τις παλιές λεζάντες (γραμμές «Πηγή:/Source:», χωρίς brief και μπλοκ «Πρωτότυπη έρευνα»). Ξαναφτιάξτε το από τα νέα `05-captions.*.md`, ώστε να μην αναρτηθεί η παλιά εκδοχή.
+5. **visual-director (μικρό):** το `video.source` (γρ.79 του 04) γράφει «Stafylidis A. et al.» ενώ παντού αλλού είναι «Stafylidis et al.». Για συνέπεια: `"Stafylidis et al. (2026). Sports, 14, 261. DOI: 10.3390/sports14070261"`.

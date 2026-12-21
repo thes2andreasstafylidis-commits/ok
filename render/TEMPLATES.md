@@ -24,4 +24,7 @@ SFX (`sfx`): `whoosh`, `pop`, `ding`, `heartbeat`, `riser`, `drop`.
 
 Σε κάθε σκηνή το `on_screen_text` εμφανίζεται ως ετικέτα στο πάνω μέρος (≤ 6 λέξεις). Οι υπότιτλοι karaoke προκύπτουν από το `voiceover`.
 
+## Πηγή (end card)
+Στο ριζικό επίπεδο του JSON: `"source": {"authors": [...], "year": 2026, "title": "...", "journal": "Sports", "volume": "14", "article": "261", "doi": "10.3390/...", "url": "https://doi.org/..."}`. Ο renderer προσθέτει αυτόματα τελευταία σκηνή (`template: source`) με φωνή «Δες την πρωτότυπη έρευνα στον σύνδεσμο από κάτω» / "See the original study in the link below" και κάρτα πηγής. Μη φτιάχνεις χειροκίνητα σκηνή `source`.
+
 Απόδοση: `cd render && node render.mjs ../videos/<φάκελος> el en`

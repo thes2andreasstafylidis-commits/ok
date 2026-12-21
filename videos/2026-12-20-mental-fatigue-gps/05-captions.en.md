@@ -3,6 +3,7 @@
 > Numbers source: `01-research-card.md`. Nothing added beyond the card.
 > Design: observational pre vs post study, no control group. Verbs stay descriptive ("rose", "was linked to"); never "improved" or "caused".
 > Revision 2 (after `06-qa-report.md`): D1 (hook "It barely shows up"), D2 (cover "GPS isn't enough"), D3 (accelerations and decelerations; only deceleration → accuracy remained), D5 (soccer coach), removed "after 90 minutes" (players with ≥ 60′ were included, p.8), "perceived mental fatigue", motivation "no significant change".
+> Revision 3: every caption (TikTok, Instagram, YouTube) ends with the "Original study" block (section 9). Citation copied verbatim from the card's "Βιβλιογραφική αναφορά" section (13 authors → first 6 + et al.). Matches the video's closing line "See the original study in the link below". On YouTube the block replaced the old "Source:" line so the citation isn't duplicated.
 
 ---
 
@@ -12,9 +13,19 @@
 Just tired legs? 40 pro soccer players reacted 49 ms slower after matches. Distance and sprints weren't linked to the drop. 🧠
 
 #sportscience #soccer #mentalfatigue #football #coaching
+
+📌 In 1 minute: Across 12 official matches, 40 professional soccer players took a 90-second phone reaction test before kickoff and within 5 minutes of the final whistle, wearing GPS during play. Reaction time rose by 49 ms and perceived mental fatigue went from 3.52 to 8.48 out of 10, while distance and sprints were not linked to the drop. Observational study, one men's team, no control group.
+
+📄 Original study:
+Stafylidis, A., Staiano, W., Mandroukas, A., Michailidis, Y., Isbilir, M., Vardakis, L., et al. (2026).
+Exploring a Mental Fatigue Signal Hidden in GPS Data: Acute Pre-to-Post-Match Psychomotor Performance and Exploratory Associations with External Load in Professional Soccer.
+Sports, 14, 261.
+🔗 https://doi.org/10.3390/sports14070261
+🔗 Link in bio
 ```
 
-- Text: 125 characters (excluding hashtags) · 5 hashtags
+- Hook text: 125 characters (excluding hashtags and the source block) · 5 hashtags
+- The "Original study" block sits below the hashtags (well within TikTok's caption limit).
 
 ---
 
@@ -35,9 +46,17 @@ Fair warning: observational study, one team, 40 men, no control group. The GPS f
 
 Save this for your next match review and send it to your coach.
 
-Source: Stafylidis et al. (2026). Sports, 14, 261. DOI: 10.3390/sports14070261
 
 #sportscience #soccer #football #mentalfatigue #coaching #performance #research #soccercoach #athletemonitoring
+
+📌 In 1 minute: Across 12 official matches, 40 professional soccer players took a 90-second phone reaction test before kickoff and within 5 minutes of the final whistle, wearing GPS during play. Reaction time rose by 49 ms and perceived mental fatigue went from 3.52 to 8.48 out of 10, while distance and sprints were not linked to the drop. Observational study, one men's team, no control group.
+
+📄 Original study:
+Stafylidis, A., Staiano, W., Mandroukas, A., Michailidis, Y., Isbilir, M., Vardakis, L., et al. (2026).
+Exploring a Mental Fatigue Signal Hidden in GPS Data: Acute Pre-to-Post-Match Psychomotor Performance and Exploratory Associations with External Load in Professional Soccer.
+Sports, 14, 261.
+🔗 https://doi.org/10.3390/sports14070261
+🔗 Link in bio
 ```
 
 - 9 hashtags (English only)
@@ -65,11 +84,16 @@ For soccer coaches: a 90-second test before & after, comparing each player to th
 
 Limitations: observational study, one team, men only, no control group.
 
-Source: Stafylidis A., Staiano W., Mandroukas A., et al. (2026). Exploring a Mental Fatigue Signal Hidden in GPS Data: Acute Pre-to-Post-Match Psychomotor Performance and Exploratory Associations with External Load in Professional Soccer. Sports, 14, 261.
-DOI: 10.3390/sports14070261
-https://doi.org/10.3390/sports14070261
-
 #sportscience #soccer #mentalfatigue
+
+📌 In 1 minute: Across 12 official matches, 40 professional soccer players took a 90-second phone reaction test before kickoff and within 5 minutes of the final whistle, wearing GPS during play. Reaction time rose by 49 ms and perceived mental fatigue went from 3.52 to 8.48 out of 10, while distance and sprints were not linked to the drop. Observational study, one men's team, no control group.
+
+📄 Original study:
+Stafylidis, A., Staiano, W., Mandroukas, A., Michailidis, Y., Isbilir, M., Vardakis, L., et al. (2026).
+Exploring a Mental Fatigue Signal Hidden in GPS Data: Acute Pre-to-Post-Match Psychomotor Performance and Exploratory Associations with External Load in Professional Soccer.
+Sports, 14, 261.
+DOI: 10.3390/sports14070261
+🔗 https://doi.org/10.3390/sports14070261
 ```
 
 ---
