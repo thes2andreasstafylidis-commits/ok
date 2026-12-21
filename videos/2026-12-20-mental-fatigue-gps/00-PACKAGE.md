@@ -1,17 +1,17 @@
 # Πακέτο short video — Mental fatigue & GPS
 
-**Status:** ✅ PASS (επιστημονικός έλεγχος, γύρος 2 — βλ. `06-qa-report.md`)  
-**Έρευνα:** Stafylidis et al. (2026). *Exploring a Mental Fatigue Signal Hidden in GPS Data…* *Sports* (MDPI), 14, 261. DOI: 10.3390/sports14070261  
+**Status:** ✅ PASS (επιστημονικός έλεγχος, γύροι 2 & 3 — βλ. `06-qa-report.md`)  
+**Έρευνα:** Stafylidis et al. (2026). Exploring a Mental Fatigue Signal Hidden in GPS Data: Acute Pre-to-Post-Match Psychomotor Performance and Exploratory Associations with External Load in Professional Soccer. *Sports*, 14, 261. https://doi.org/10.3390/sports14070261  
 **Γλώσσες:** Ελληνικά, Αγγλικά
 
 ## Βίντεο
 
-| Γλώσσα | Αρχείο | Preview |
-|---|---|---|
-| EL | `mental-fatigue-gps.el.mp4` | `preview.el.png` |
-| EN | `mental-fatigue-gps.en.mp4` | `preview.en.png` |
+| Γλώσσα | Αρχείο | Διάρκεια | Preview |
+|---|---|---|---|
+| EL | `mental-fatigue-gps.el.mp4` | 61″ | `preview.el.png` |
+| EN | `mental-fatigue-gps.en.mp4` | 58″ | `preview.en.png` |
 
-9:16, 1080×1920, 30 fps, φωνή Piper TTS, karaoke υπότιτλοι, SFX. Ξανα-απόδοση: `cd render && node render.mjs ../videos/2026-12-20-mental-fatigue-gps el en`.
+9:16, 1080×1920, 30 fps, φωνή Piper TTS, karaoke υπότιτλοι, SFX. Τελευταία σκηνή: κάρτα πηγής «Δες την πρωτότυπη έρευνα στον σύνδεσμο από κάτω» με συγγραφείς, έτος, τίτλο, περιοδικό, DOI. Ξανα-απόδοση: `cd render && node render.mjs ../videos/2026-12-20-mental-fatigue-gps el en`.
 
 ## Ελληνικά
 
@@ -38,10 +38,11 @@
 
 Στείλε το στον προπονητή σου. Το GPS μετράει μέτρα, όχι μυαλό.
 
-### Λεζάντες
+### Λεζάντες ανάρτησης (copy-paste)
 > Πηγή αριθμών: `01-research-card.md`. Κανένας αριθμός εκτός κάρτας.
 > Σχεδιασμός: παρατηρησιακή μελέτη pre vs post, χωρίς ομάδα ελέγχου. Γι' αυτό τα ρήματα είναι περιγραφικά («αυξήθηκε», «συνδέθηκε») και πουθενά δεν γράφουμε «βελτίωσε» ή «προκάλεσε».
 > Αναθεώρηση 2 (μετά το `06-qa-report.md`): Δ1 (hook «Σχεδόν δεν φαίνεται»), Δ2 (cover «Το GPS δεν αρκεί»), Δ3 (επιταχύνσεις και επιβραδύνσεις, μένει μόνο επιβραδύνσεις → ακρίβεια), Δ5 (προπονητής ποδοσφαίρου), αφαίρεση «μετά από 90 λεπτά» (κρατήθηκαν παίκτες με ≥ 60′, σ.8), «αίσθηση πνευματικής κόπωσης», κίνητρο «χωρίς σημαντική αλλαγή».
+> Αναθεώρηση 3: κάθε λεζάντα (TikTok, Instagram, YouTube) κλείνει με το μπλοκ «Πρωτότυπη έρευνα» (ενότητα 9). Αναφορά αυτούσια από την ενότητα «Βιβλιογραφική αναφορά» της κάρτας (13 συγγραφείς → 6 πρώτοι + et al.). Ταιριάζει με το κλείσιμο του βίντεο «Δες την πρωτότυπη έρευνα στον σύνδεσμο από κάτω». Στο YouTube το μπλοκ αντικατέστησε την παλιά γραμμή «Πηγή:» για να μη διπλασιάζεται η αναφορά.
 
 ---
 
@@ -51,9 +52,19 @@
 Κουράζεται και το μυαλό στο ποδόσφαιρο; 40 επαγγελματίες: +49 ms πιο αργές αντιδράσεις μετά τον αγώνα. Χιλιόμετρα και σπριντ δεν συνδέθηκαν. 🧠
 
 #ποδόσφαιρο #sportscience #mentalfatigue #προπόνηση #football
+
+📌 Σε 1 λεπτό: Σε 12 επίσημους αγώνες, 40 επαγγελματίες ποδοσφαιριστές έκαναν τεστ αντίδρασης 90″ στο κινητό πριν τη σέντρα και μέσα σε 5 λεπτά από το τελικό σφύριγμα, φορώντας GPS στον αγώνα. Ο χρόνος αντίδρασης αυξήθηκε κατά 49 ms και η αίσθηση πνευματικής κόπωσης από 3,52 σε 8,48 στα 10, ενώ χιλιόμετρα και σπριντ δεν συνδέθηκαν με την πτώση. Παρατηρησιακή μελέτη, μία ομάδα ανδρών, χωρίς ομάδα ελέγχου.
+
+📄 Πρωτότυπη έρευνα:
+Stafylidis, A., Staiano, W., Mandroukas, A., Michailidis, Y., Isbilir, M., Vardakis, L., et al. (2026).
+Exploring a Mental Fatigue Signal Hidden in GPS Data: Acute Pre-to-Post-Match Psychomotor Performance and Exploratory Associations with External Load in Professional Soccer.
+Sports, 14, 261.
+🔗 https://doi.org/10.3390/sports14070261
+🔗 Link και στο bio
 ```
 
-- Κείμενο: 140 χαρακτήρες (χωρίς τα hashtags) · 5 hashtags
+- Κείμενο hook: 140 χαρακτήρες (χωρίς τα hashtags και το μπλοκ πηγής) · 5 hashtags
+- Το μπλοκ «Πρωτότυπη έρευνα» μπαίνει κάτω από τα hashtags (το όριο λεζάντας του TikTok το χωράει άνετα).
 
 ---
 
@@ -74,9 +85,17 @@
 
 Κάνε save για την επόμενη ανάλυση αγώνα και στείλ' το στον προπονητή σου.
 
-Πηγή: Stafylidis et al. (2026). Sports, 14, 261. DOI: 10.3390/sports14070261
 
 #ποδόσφαιρο #προπόνηση #αθλητισμός #έρευνα #sportscience #mentalfatigue #football #coach #performance
+
+📌 Σε 1 λεπτό: Σε 12 επίσημους αγώνες, 40 επαγγελματίες ποδοσφαιριστές έκαναν τεστ αντίδρασης 90″ στο κινητό πριν τη σέντρα και μέσα σε 5 λεπτά από το τελικό σφύριγμα, φορώντας GPS στον αγώνα. Ο χρόνος αντίδρασης αυξήθηκε κατά 49 ms και η αίσθηση πνευματικής κόπωσης από 3,52 σε 8,48 στα 10, ενώ χιλιόμετρα και σπριντ δεν συνδέθηκαν με την πτώση. Παρατηρησιακή μελέτη, μία ομάδα ανδρών, χωρίς ομάδα ελέγχου.
+
+📄 Πρωτότυπη έρευνα:
+Stafylidis, A., Staiano, W., Mandroukas, A., Michailidis, Y., Isbilir, M., Vardakis, L., et al. (2026).
+Exploring a Mental Fatigue Signal Hidden in GPS Data: Acute Pre-to-Post-Match Psychomotor Performance and Exploratory Associations with External Load in Professional Soccer.
+Sports, 14, 261.
+🔗 https://doi.org/10.3390/sports14070261
+🔗 Link και στο bio
 ```
 
 - 9 hashtags (μείγμα ελληνικών και διεθνών)
@@ -104,11 +123,16 @@
 
 Περιορισμοί: παρατηρησιακή μελέτη, μία ομάδα, μόνο άνδρες, χωρίς ομάδα ελέγχου.
 
-Πηγή: Stafylidis A., Staiano W., Mandroukas A., et al. (2026). Exploring a Mental Fatigue Signal Hidden in GPS Data: Acute Pre-to-Post-Match Psychomotor Performance and Exploratory Associations with External Load in Professional Soccer. Sports, 14, 261.
-DOI: 10.3390/sports14070261
-https://doi.org/10.3390/sports14070261
-
 #ποδόσφαιρο #sportscience #mentalfatigue
+
+📌 Σε 1 λεπτό: Σε 12 επίσημους αγώνες, 40 επαγγελματίες ποδοσφαιριστές έκαναν τεστ αντίδρασης 90″ στο κινητό πριν τη σέντρα και μέσα σε 5 λεπτά από το τελικό σφύριγμα, φορώντας GPS στον αγώνα. Ο χρόνος αντίδρασης αυξήθηκε κατά 49 ms και η αίσθηση πνευματικής κόπωσης από 3,52 σε 8,48 στα 10, ενώ χιλιόμετρα και σπριντ δεν συνδέθηκαν με την πτώση. Παρατηρησιακή μελέτη, μία ομάδα ανδρών, χωρίς ομάδα ελέγχου.
+
+📄 Πρωτότυπη έρευνα:
+Stafylidis, A., Staiano, W., Mandroukas, A., Michailidis, Y., Isbilir, M., Vardakis, L., et al. (2026).
+Exploring a Mental Fatigue Signal Hidden in GPS Data: Acute Pre-to-Post-Match Psychomotor Performance and Exploratory Associations with External Load in Professional Soccer.
+Sports, 14, 261.
+DOI: 10.3390/sports14070261
+🔗 https://doi.org/10.3390/sports14070261
 ```
 
 ---
@@ -158,10 +182,11 @@ Fair warning: one team, no control group, preliminary findings.
 
 Send this to your coach. GPS measures meters, not minds.
 
-### Λεζάντες
+### Λεζάντες ανάρτησης (copy-paste)
 > Numbers source: `01-research-card.md`. Nothing added beyond the card.
 > Design: observational pre vs post study, no control group. Verbs stay descriptive ("rose", "was linked to"); never "improved" or "caused".
 > Revision 2 (after `06-qa-report.md`): D1 (hook "It barely shows up"), D2 (cover "GPS isn't enough"), D3 (accelerations and decelerations; only deceleration → accuracy remained), D5 (soccer coach), removed "after 90 minutes" (players with ≥ 60′ were included, p.8), "perceived mental fatigue", motivation "no significant change".
+> Revision 3: every caption (TikTok, Instagram, YouTube) ends with the "Original study" block (section 9). Citation copied verbatim from the card's "Βιβλιογραφική αναφορά" section (13 authors → first 6 + et al.). Matches the video's closing line "See the original study in the link below". On YouTube the block replaced the old "Source:" line so the citation isn't duplicated.
 
 ---
 
@@ -171,9 +196,19 @@ Send this to your coach. GPS measures meters, not minds.
 Just tired legs? 40 pro soccer players reacted 49 ms slower after matches. Distance and sprints weren't linked to the drop. 🧠
 
 #sportscience #soccer #mentalfatigue #football #coaching
+
+📌 In 1 minute: Across 12 official matches, 40 professional soccer players took a 90-second phone reaction test before kickoff and within 5 minutes of the final whistle, wearing GPS during play. Reaction time rose by 49 ms and perceived mental fatigue went from 3.52 to 8.48 out of 10, while distance and sprints were not linked to the drop. Observational study, one men's team, no control group.
+
+📄 Original study:
+Stafylidis, A., Staiano, W., Mandroukas, A., Michailidis, Y., Isbilir, M., Vardakis, L., et al. (2026).
+Exploring a Mental Fatigue Signal Hidden in GPS Data: Acute Pre-to-Post-Match Psychomotor Performance and Exploratory Associations with External Load in Professional Soccer.
+Sports, 14, 261.
+🔗 https://doi.org/10.3390/sports14070261
+🔗 Link in bio
 ```
 
-- Text: 125 characters (excluding hashtags) · 5 hashtags
+- Hook text: 125 characters (excluding hashtags and the source block) · 5 hashtags
+- The "Original study" block sits below the hashtags (well within TikTok's caption limit).
 
 ---
 
@@ -194,9 +229,17 @@ Fair warning: observational study, one team, 40 men, no control group. The GPS f
 
 Save this for your next match review and send it to your coach.
 
-Source: Stafylidis et al. (2026). Sports, 14, 261. DOI: 10.3390/sports14070261
 
 #sportscience #soccer #football #mentalfatigue #coaching #performance #research #soccercoach #athletemonitoring
+
+📌 In 1 minute: Across 12 official matches, 40 professional soccer players took a 90-second phone reaction test before kickoff and within 5 minutes of the final whistle, wearing GPS during play. Reaction time rose by 49 ms and perceived mental fatigue went from 3.52 to 8.48 out of 10, while distance and sprints were not linked to the drop. Observational study, one men's team, no control group.
+
+📄 Original study:
+Stafylidis, A., Staiano, W., Mandroukas, A., Michailidis, Y., Isbilir, M., Vardakis, L., et al. (2026).
+Exploring a Mental Fatigue Signal Hidden in GPS Data: Acute Pre-to-Post-Match Psychomotor Performance and Exploratory Associations with External Load in Professional Soccer.
+Sports, 14, 261.
+🔗 https://doi.org/10.3390/sports14070261
+🔗 Link in bio
 ```
 
 - 9 hashtags (English only)
@@ -224,11 +267,16 @@ For soccer coaches: a 90-second test before & after, comparing each player to th
 
 Limitations: observational study, one team, men only, no control group.
 
-Source: Stafylidis A., Staiano W., Mandroukas A., et al. (2026). Exploring a Mental Fatigue Signal Hidden in GPS Data: Acute Pre-to-Post-Match Psychomotor Performance and Exploratory Associations with External Load in Professional Soccer. Sports, 14, 261.
-DOI: 10.3390/sports14070261
-https://doi.org/10.3390/sports14070261
-
 #sportscience #soccer #mentalfatigue
+
+📌 In 1 minute: Across 12 official matches, 40 professional soccer players took a 90-second phone reaction test before kickoff and within 5 minutes of the final whistle, wearing GPS during play. Reaction time rose by 49 ms and perceived mental fatigue went from 3.52 to 8.48 out of 10, while distance and sprints were not linked to the drop. Observational study, one men's team, no control group.
+
+📄 Original study:
+Stafylidis, A., Staiano, W., Mandroukas, A., Michailidis, Y., Isbilir, M., Vardakis, L., et al. (2026).
+Exploring a Mental Fatigue Signal Hidden in GPS Data: Acute Pre-to-Post-Match Psychomotor Performance and Exploratory Associations with External Load in Professional Soccer.
+Sports, 14, 261.
+DOI: 10.3390/sports14070261
+🔗 https://doi.org/10.3390/sports14070261
 ```
 
 ---
@@ -280,14 +328,13 @@ Stafylidis et al. (2026). *Sports*. DOI: 10.3390/sports14070261
 | 21 | caveat | Παρατηρησιακή μελέτη | Observational study |
 | 22 | cta | Στείλ' το στον προπονητή | Send to your coach |
 | 23 | hook | Μέτρα ≠ μυαλό | Meters ≠ minds |
+| 24 | source (αυτόματο) | Πρωτότυπη έρευνα ↓ | Original study ↓ |
 
 Λεπτομέρειες: `03-storyboard.md`, `04-scenes.json`, εξώφυλλο: `04-cover.md`.
 
 ## Οδηγίες ανεβάσματος
-- Ελληνικό MP4 → ελληνικό κανάλι, με τις ελληνικές λεζάντες· αγγλικό MP4 → αγγλικό κανάλι.
-- Cover frame: βλ. `04-cover.md`.
-- Pinned comment: βλ. λεζάντες.
-- Πριν το ανέβασμα: δες το βίντεο μία φορά ολόκληρο με ήχο.
-
-## Έλεγχος ποιότητας
-Βλ. `06-qa-report.md` (PASS, γύρος 2). Εφαρμόστηκαν επιπλέον οι προτάσεις για τις σκηνές 15 («καμία σημαντική σχέση») και 16 («r ≈ 0,2–0,3»). Οι υπόλοιπες προτάσεις του report (μικρές διατυπώσεις) δεν αλλάζουν το PASS.
+- Ελληνικό MP4 → ελληνικό κανάλι με τις ελληνικές λεζάντες· αγγλικό MP4 → αγγλικό κανάλι.
+- Κάθε λεζάντα τελειώνει με το μπλοκ «Πρωτότυπη έρευνα» (brief + πλήρης αναφορά + DOI).
+- Instagram/TikTok: οι σύνδεσμοι στη λεζάντα δεν είναι clickable → βάλε το https://doi.org/10.3390/sports14070261 και στο bio ή στο πρώτο σχόλιο. YouTube: ο σύνδεσμος στην περιγραφή είναι clickable.
+- Pinned comment & cover: βλ. παραπάνω / `04-cover.md`.
+- Δες το βίντεο μία φορά ολόκληρο με ήχο πριν το ανέβασμα.
